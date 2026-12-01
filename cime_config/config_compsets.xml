@@ -121,6 +121,11 @@
     <lname>AMIP_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE%PRES_DOCN%DOM_MOSART_DGLC%NOEVOLVE_SWAV_SESP</lname>
   </compset>
 
+  <compset>
+    <alias>NFHISTnudgeERA5</alias>
+    <lname>AMIP_CAM70%LT%NORESM%GHGCAMoslo%nudgeERA5_CLM60%FATES-NCFB%NORESM_CICE%PRES_DOCN%DOM_MOSART_DGLC%NOEVOLVE_SWAV_SESP</lname>
+  </compset>
+  
   <!-- ********************************* -->
   <!-- Hybrid NorESM / CAM-chem compsets -->
   <!-- ********************************* -->
@@ -388,7 +393,7 @@
         <value  compset="AMIP_CAM">1979-01-01</value>
         <value  compset="1850_CAM">0001-01-01</value>
         <value  compset="2000_CAM">0001-01-01</value>
-
+        <value  compset="AMIP_CAM.*%nudgeERA5">1998-01-01</value>
         <value  compset="CAM.*%SCAMARM95">1995-07-18</value>
         <value  compset="CAM.*%SCAMARM97">1997-06-18</value>
         <value  compset="CAM.*%SCAMATEX">1969-02-15</value>
@@ -461,6 +466,7 @@
       <values match="first">
 	<value  compset="%SDYN">GREGORIAN</value>
 	<value  compset="%NUDG">GREGORIAN</value>
+	<value  compset="AMIP_CAM.*%nudgeERA5">GREGORIAN</value>
  	<value  compset="HIST_CAM\d0%WX">GREGORIAN</value>
       </values>
     </entry>

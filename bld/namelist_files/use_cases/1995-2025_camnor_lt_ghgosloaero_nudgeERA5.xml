@@ -1,0 +1,309 @@
+<?xml version="1.0"?>
+<namelist_defaults>
+
+<!-- Solar data from NRL -->
+<solar_irrad_data_file>atm/cam/solar/SolarForcingCMIP7-4.6_18491230-20240101_sumEPP_c20250630.nc</solar_irrad_data_file>
+
+<!-- LBC Files -->
+<flbc_file>atm/waccm/lb/cmip7_ghg_version20260727/ghg_cmip7_CMIP_CR-CMIP-1-0-0_1750-2023_monthly_gnz_0p5degLat_version20260727.nc</flbc_file>
+<flbc_type>'SERIAL'</flbc_type>
+<flbc_list>'CO2','CH4','N2O','CFC11','CFC12','CFC11eq'</flbc_list>
+
+
+<!-- Nudging data -->
+
+<Nudge_model>.true.</Nudge_model>
+<Nudge_Datapath>$INPUTDATA_ROOT/noresm-only/inputForNudging/era5</Nudge_Datapath>
+<Nudge_Meshfile>$INPUTDATA_ROOT/noresm-only/inputForNudging/era5_UVPS_ESMF_Mesh_cdf5.nc</Nudge_Meshfile>
+<Nudge_Data_taxmode>limit</Nudge_Data_taxmode>
+<Nudge_beg_day>1</Nudge_beg_day>
+<Nudge_end_day>31</Nudge_end_day>
+<Nudge_beg_month>1</Nudge_beg_month>
+<Nudge_end_month>12</Nudge_end_month>
+<Nudge_beg_year>2000</Nudge_beg_year>
+<Nudge_end_year>2001</Nudge_end_year>
+<Nudge_Data_Year_Align>2000</Nudge_Data_Year_Align>
+<Nudge_Data_Year_First>2000</Nudge_Data_Year_First>
+<Nudge_Data_Year_Last>2022</Nudge_Data_Year_Last>
+<Model_update_times_per_day>48</Model_update_times_per_day>
+<Nudge_Uprof>1</Nudge_Uprof>
+<Nudge_Ucoef>1.0</Nudge_Ucoef>
+<Nudge_Vprof>1</Nudge_Vprof>
+<Nudge_Vcoef>1.0</Nudge_Vcoef>
+<Nudge_Filenames>
+ 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199501.nc', 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199502.nc',
+ 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199503.nc', 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199504.nc',
+ 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199505.nc', 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199506.nc',
+ 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199507.nc', 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199508.nc',
+ 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199509.nc', 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199510.nc',
+ 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199511.nc', 'era5_UVPS_58levels_1995/era5_UVPS_58levels_199512.nc',
+ 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199601.nc', 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199602.nc',
+ 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199603.nc', 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199604.nc',
+ 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199605.nc', 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199606.nc',
+ 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199607.nc', 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199608.nc',
+ 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199609.nc', 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199610.nc',
+ 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199611.nc', 'era5_UVPS_58levels_1996/era5_UVPS_58levels_199612.nc',
+ 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199701.nc', 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199702.nc',
+ 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199703.nc', 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199704.nc',
+ 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199705.nc', 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199706.nc',
+ 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199707.nc', 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199708.nc',
+ 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199709.nc', 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199710.nc',
+ 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199711.nc', 'era5_UVPS_58levels_1997/era5_UVPS_58levels_199712.nc',
+ 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199801.nc', 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199802.nc',
+ 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199803.nc', 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199804.nc',
+ 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199805.nc', 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199806.nc',
+ 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199807.nc', 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199808.nc',
+ 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199809.nc', 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199810.nc',
+ 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199811.nc', 'era5_UVPS_58levels_1998/era5_UVPS_58levels_199812.nc',
+ 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199901.nc', 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199902.nc',
+ 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199903.nc', 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199904.nc',
+ 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199905.nc', 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199906.nc',
+ 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199907.nc', 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199908.nc',
+ 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199909.nc', 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199910.nc',
+ 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199911.nc', 'era5_UVPS_58levels_1999/era5_UVPS_58levels_199912.nc',
+ 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200001.nc', 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200002.nc',
+ 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200003.nc', 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200004.nc',
+ 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200005.nc', 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200006.nc',
+ 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200007.nc', 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200008.nc',
+ 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200009.nc', 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200010.nc',
+ 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200011.nc', 'era5_UVPS_58levels_2000/era5_UVPS_58levels_200012.nc',
+ 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200101.nc', 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200102.nc',
+ 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200103.nc', 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200104.nc',
+ 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200105.nc', 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200106.nc',
+ 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200107.nc', 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200108.nc',
+ 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200109.nc', 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200110.nc',
+ 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200111.nc', 'era5_UVPS_58levels_2001/era5_UVPS_58levels_200112.nc',
+ 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200201.nc', 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200202.nc',
+ 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200203.nc', 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200204.nc',
+ 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200205.nc', 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200206.nc',
+ 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200207.nc', 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200208.nc',
+ 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200209.nc', 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200210.nc',
+ 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200211.nc', 'era5_UVPS_58levels_2002/era5_UVPS_58levels_200212.nc',
+ 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200301.nc', 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200302.nc',
+ 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200303.nc', 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200304.nc',
+ 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200305.nc', 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200306.nc',
+ 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200307.nc', 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200308.nc',
+ 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200309.nc', 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200310.nc',
+ 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200311.nc', 'era5_UVPS_58levels_2003/era5_UVPS_58levels_200312.nc',
+ 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200401.nc', 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200402.nc',
+ 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200403.nc', 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200404.nc',
+ 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200405.nc', 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200406.nc',
+ 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200407.nc', 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200408.nc',
+ 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200409.nc', 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200410.nc',
+ 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200411.nc', 'era5_UVPS_58levels_2004/era5_UVPS_58levels_200412.nc',
+ 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200501.nc', 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200502.nc',
+ 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200503.nc', 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200504.nc',
+ 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200505.nc', 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200506.nc',
+ 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200507.nc', 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200508.nc',
+ 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200509.nc', 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200510.nc',
+ 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200511.nc', 'era5_UVPS_58levels_2005/era5_UVPS_58levels_200512.nc',
+ 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200601.nc', 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200602.nc',
+ 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200603.nc', 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200604.nc',
+ 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200605.nc', 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200606.nc',
+ 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200607.nc', 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200608.nc',
+ 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200609.nc', 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200610.nc',
+ 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200611.nc', 'era5_UVPS_58levels_2006/era5_UVPS_58levels_200612.nc',
+ 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200701.nc', 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200702.nc',
+ 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200703.nc', 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200704.nc',
+ 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200705.nc', 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200706.nc',
+ 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200707.nc', 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200708.nc',
+ 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200709.nc', 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200710.nc',
+ 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200711.nc', 'era5_UVPS_58levels_2007/era5_UVPS_58levels_200712.nc',
+ 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200801.nc', 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200802.nc',
+ 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200803.nc', 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200804.nc',
+ 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200805.nc', 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200806.nc',
+ 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200807.nc', 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200808.nc',
+ 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200809.nc', 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200810.nc',
+ 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200811.nc', 'era5_UVPS_58levels_2008/era5_UVPS_58levels_200812.nc',
+ 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200901.nc', 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200902.nc',
+ 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200903.nc', 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200904.nc',
+ 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200905.nc', 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200906.nc',
+ 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200907.nc', 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200908.nc',
+ 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200909.nc', 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200910.nc',
+ 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200911.nc', 'era5_UVPS_58levels_2009/era5_UVPS_58levels_200912.nc',
+ 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201001.nc', 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201002.nc',
+ 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201003.nc', 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201004.nc',
+ 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201005.nc', 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201006.nc',
+ 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201007.nc', 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201008.nc',
+ 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201009.nc', 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201010.nc',
+ 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201011.nc', 'era5_UVPS_58levels_2010/era5_UVPS_58levels_201012.nc',
+ 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201101.nc', 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201102.nc',
+ 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201103.nc', 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201104.nc',
+ 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201105.nc', 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201106.nc',
+ 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201107.nc', 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201108.nc',
+ 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201109.nc', 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201110.nc',
+ 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201111.nc', 'era5_UVPS_58levels_2011/era5_UVPS_58levels_201112.nc',
+ 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201201.nc', 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201202.nc',
+ 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201203.nc', 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201204.nc',
+ 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201205.nc', 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201206.nc',
+ 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201207.nc', 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201208.nc',
+ 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201209.nc', 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201210.nc',
+ 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201211.nc', 'era5_UVPS_58levels_2012/era5_UVPS_58levels_201212.nc',
+ 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201301.nc', 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201302.nc',
+ 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201303.nc', 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201304.nc',
+ 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201305.nc', 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201306.nc',
+ 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201307.nc', 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201308.nc',
+ 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201309.nc', 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201310.nc',
+ 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201311.nc', 'era5_UVPS_58levels_2013/era5_UVPS_58levels_201312.nc',
+ 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201401.nc', 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201402.nc',
+ 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201403.nc', 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201404.nc',
+ 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201405.nc', 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201406.nc',
+ 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201407.nc', 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201408.nc',
+ 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201409.nc', 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201410.nc',
+ 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201411.nc', 'era5_UVPS_58levels_2014/era5_UVPS_58levels_201412.nc',
+ 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201501.nc', 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201502.nc',
+ 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201503.nc', 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201504.nc',
+ 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201505.nc', 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201506.nc',
+ 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201507.nc', 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201508.nc',
+ 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201509.nc', 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201510.nc',
+ 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201511.nc', 'era5_UVPS_58levels_2015/era5_UVPS_58levels_201512.nc',
+ 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201601.nc', 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201602.nc',
+ 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201603.nc', 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201604.nc',
+ 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201605.nc', 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201606.nc',
+ 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201607.nc', 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201608.nc',
+ 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201609.nc', 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201610.nc',
+ 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201611.nc', 'era5_UVPS_58levels_2016/era5_UVPS_58levels_201612.nc',
+ 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201701.nc', 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201702.nc',
+ 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201703.nc', 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201704.nc',
+ 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201705.nc', 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201706.nc',
+ 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201707.nc', 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201708.nc',
+ 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201709.nc', 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201710.nc',
+ 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201711.nc', 'era5_UVPS_58levels_2017/era5_UVPS_58levels_201712.nc',
+ 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201801.nc', 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201802.nc',
+ 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201803.nc', 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201804.nc',
+ 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201805.nc', 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201806.nc',
+ 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201807.nc', 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201808.nc',
+ 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201809.nc', 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201810.nc',
+ 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201811.nc', 'era5_UVPS_58levels_2018/era5_UVPS_58levels_201812.nc',
+ 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201901.nc', 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201902.nc',
+ 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201903.nc', 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201904.nc',
+ 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201905.nc', 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201906.nc',
+ 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201907.nc', 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201908.nc',
+ 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201909.nc', 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201910.nc',
+ 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201911.nc', 'era5_UVPS_58levels_2019/era5_UVPS_58levels_201912.nc',
+ 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202001.nc', 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202002.nc',
+ 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202003.nc', 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202004.nc',
+ 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202005.nc', 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202006.nc',
+ 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202007.nc', 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202008.nc',
+ 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202009.nc', 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202010.nc',
+ 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202011.nc', 'era5_UVPS_58levels_2020/era5_UVPS_58levels_202012.nc',
+ 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202101.nc', 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202102.nc',
+ 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202103.nc', 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202104.nc',
+ 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202105.nc', 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202106.nc',
+ 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202107.nc', 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202108.nc',
+ 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202109.nc', 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202110.nc',
+ 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202111.nc', 'era5_UVPS_58levels_2021/era5_UVPS_58levels_202112.nc',
+ 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202201.nc', 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202202.nc',
+ 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202203.nc', 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202204.nc',
+ 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202205.nc', 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202206.nc',
+ 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202207.nc', 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202208.nc',
+ 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202209.nc', 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202210.nc',
+ 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202211.nc', 'era5_UVPS_58levels_2022/era5_UVPS_58levels_202212.nc',
+ 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202301.nc', 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202302.nc',
+ 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202303.nc', 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202304.nc',
+ 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202305.nc', 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202306.nc',
+ 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202307.nc', 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202308.nc',
+ 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202309.nc', 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202310.nc',
+ 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202311.nc', 'era5_UVPS_58levels_2023/era5_UVPS_58levels_202312.nc',
+ 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202401.nc', 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202402.nc',
+ 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202403.nc', 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202404.nc',
+ 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202405.nc', 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202406.nc',
+ 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202407.nc', 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202408.nc',
+ 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202409.nc', 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202410.nc',
+ 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202411.nc', 'era5_UVPS_58levels_2024/era5_UVPS_58levels_202412.nc',
+ 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202501.nc', 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202502.nc',
+ 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202503.nc', 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202504.nc',
+ 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202505.nc', 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202506.nc',
+ 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202507.nc', 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202508.nc',
+ 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202509.nc', 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202510.nc',
+ 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202511.nc', 'era5_UVPS_58levels_2025/era5_UVPS_58levels_202512.nc',
+</Nudge_Filenames>
+<!-- Low top upper boundary conditions disabled by default in NorESM3-->
+
+<!-- ozone data -->
+<prescribed_ozone_datapath> 'atm/cam/ozone_strataero'                                                  </prescribed_ozone_datapath>
+<prescribed_ozone_file    > 'ozone_vmro3_CMIP_FZJ-CMIP-ozone-2-0_1849-2022_1.9x2.5_version20260722.nc' </prescribed_ozone_file>
+<prescribed_ozone_name    > 'O3'                                                                       </prescribed_ozone_name>
+<prescribed_ozone_type    > INTERP_MISSING_MONTHS                                                      </prescribed_ozone_type>
+
+<!-- Prescribed oxidants for aerosol chemistry -->
+<tracer_cnst_datapath >   'atm/cam/tracer_cnst'                                                        </tracer_cnst_datapath>
+<tracer_cnst_file     >   'oxidants_1849-2026_1.9x2.5_version20261021.nc'                              </tracer_cnst_file>
+<tracer_cnst_specifier>   'O3','OH','NO3','HO2','HALONS'                                               </tracer_cnst_specifier>
+<tracer_cnst_type     >   INTERP_MISSING_MONTHS                                                        </tracer_cnst_type>
+<tracer_cnst_filelist >   ''                                                                           </tracer_cnst_filelist>
+
+<!-- External forcing -->
+<ext_frc_type>INTERP_MISSING_MONTHS</ext_frc_type>
+<ext_frc_specifier hgrid="ne16np4" npg="3">
+        'BC_AX  ->  0.1*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_BC_airALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_AX  ->  0.1*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_BC_anthroprofALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_N   ->  0.9*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_BC_airALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_N   ->  0.9*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_BC_anthroprofALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_NI  ->  $INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_BC_bbALL_vertical_1849-2023_ne16pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'OM_NI  ->  1.4*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_OC_airALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'OM_NI  ->  1.4*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_OC_anthroprofALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'OM_NI  ->  2.6*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_OC_bbALL_vertical_1849-2023_ne16pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_airALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_anthroprofALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_bbALL_vertical_1849-2023_ne16pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_volcALL_vertical_1849-2023_ne16pg3_AeroCom2006_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_airALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_anthroprofALL_vertical_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_bbALL_vertical_1849-2023_ne16pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_volcALL_vertical_1849-2023_ne16pg3_AeroCom2006_version20260209.nc'
+</ext_frc_specifier>
+
+<ext_frc_specifier hgrid="ne30np4" npg="3">
+        'BC_AX  ->  0.1*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_BC_airALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_AX  ->  0.1*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_BC_anthroprofALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_N   ->  0.9*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_BC_airALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_N   ->  0.9*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_BC_anthroprofALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_NI  ->  $INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_BC_bbALL_vertical_1849-2023_ne30pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'OM_NI  ->  1.4*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_OC_airALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'OM_NI  ->  1.4*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_OC_anthroprofALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'OM_NI  ->  2.6*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_OC_bbALL_vertical_1849-2023_ne30pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_airALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_anthroprofALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_bbALL_vertical_1849-2023_ne30pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_volcALL_vertical_1849-2023_ne30pg3_AeroCom2006_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_airALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_anthroprofALL_vertical_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_bbALL_vertical_1849-2023_ne30pg3_DRES-CMIP-BB4CMIP7-2-0_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_volcALL_vertical_1849-2023_ne30pg3_AeroCom2006_version20260209.nc'
+</ext_frc_specifier>
+
+
+
+<!-- Surface emissions -->
+<srf_emis_type>INTERP_MISSING_MONTHS</srf_emis_type>
+<srf_emis_specifier hgrid="ne16np4" npg="3">
+        'BC_AX  ->  0.1*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_BC_anthrosurfALL_surface_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_N   ->  0.9*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_BC_anthrosurfALL_surface_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'OM_NI  ->  1.4*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_OC_anthrosurfALL_surface_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_anthrosurfALL_surface_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne16pg3/emissions_cmip7_noresm3_S_anthrosurfALL_surface_1849-2023_ne16pg3_CEDS-CMIP-2025-04-18_version20260209.nc'
+</srf_emis_specifier>
+
+<srf_emis_specifier hgrid="ne30np4" npg="3">
+        'BC_AX  ->  0.1*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_BC_anthrosurfALL_surface_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'BC_N   ->  0.9*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_BC_anthrosurfALL_surface_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'OM_NI  ->  1.4*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_OC_anthrosurfALL_surface_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO2    ->  0.975*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_anthrosurfALL_surface_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc',
+        'SO4_PR ->  0.025*$INPUTDATA_ROOT/atm/cam/chem/emis/cmip7_emissions_version20260209/ne30pg3/emissions_cmip7_noresm3_S_anthrosurfALL_surface_1849-2023_ne30pg3_CEDS-CMIP-2025-04-18_version20260209.nc'
+</srf_emis_specifier>
+
+<csw_time_type>SERIAL</csw_time_type>
+
+<rad_climate>'A:Q:H2O','N:O2:O2','A:CO2:CO2','N:ozone:O3','A:N2O:N2O','A:CH4:CH4','N:CFC11STAR:CFC11','A:CFC12:CFC12'</rad_climate>
+
+<!--Options for megan -->
+<megan_specifier>'isoprene = isoprene','monoterp = myrcene + sabinene + limonene+ carene_3 + ocimene_t_b + pinene_b + pinene_a'</megan_specifier>
+
+<prescribed_volcaero_datapath>atm/cam/volc/cmip7_volcaod_v20260105</prescribed_volcaero_datapath>
+<prescribed_volcaero_file>UOEXETER-CMIP-2-2-1_175001-202312_intpwghtavg_v20260105.nc</prescribed_volcaero_file>
+
+<!-- for prescribed deposition and emission fluxes -->
+<sim_year>1995-2022</sim_year>
+
+</namelist_defaults>
