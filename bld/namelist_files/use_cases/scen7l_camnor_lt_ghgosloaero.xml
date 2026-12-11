@@ -13,13 +13,13 @@
 
 <!-- ozone data -->
 <prescribed_ozone_datapath> 'atm/cam/ozone_strataero'                                                  </prescribed_ozone_datapath>
-<prescribed_ozone_file    > 'ozone_vmro3_ScenarioMIP_FZJ-CMIP-ozone-l-1-0_2021-2101_1.9x2.5_version20261031.nc' </prescribed_ozone_file>
+<prescribed_ozone_file    > 'ozone_vmro3_ScenarioMIP_FZJ-CMIP-ozone-l-1-0_2021-2501_1.9x2.5_version20261031.nc' </prescribed_ozone_file>
 <prescribed_ozone_name    > 'O3'                                                                       </prescribed_ozone_name>
 <prescribed_ozone_type    > INTERP_MISSING_MONTHS                                                      </prescribed_ozone_type>
 
 <!-- Prescribed oxidants for aerosol chemistry -->
 <tracer_cnst_datapath >   'atm/cam/tracer_cnst'                                                        </tracer_cnst_datapath>
-<tracer_cnst_file     >   'oxidants_2021-2101_scen-l_1.9x2.5_version20261021.nc'                       </tracer_cnst_file>
+<tracer_cnst_file     >   'oxidants_2021-2501_scen-l_1.9x2.5_version20261021.nc'                       </tracer_cnst_file>
 <tracer_cnst_specifier>   'O3','OH','NO3','HO2','HALONS'                                               </tracer_cnst_specifier>
 <tracer_cnst_type     >   INTERP_MISSING_MONTHS                                                        </tracer_cnst_type>
 <tracer_cnst_filelist >   ''                                                                           </tracer_cnst_filelist>
@@ -97,31 +97,31 @@
 <co2_readflux_fuel>.false.</co2_readflux_fuel>
 <co2_readflux_aircraft co2_cycle="1">.true.</co2_readflux_aircraft>
 <co2_readflux_fuel co2_cycle="1">.true.</co2_readflux_fuel>
-<aircraft_co2_datafile co2_cycle="1">atm/cam/ggas/emissions-cmip7_CO2_anthro_ac_ScenarioMIP_IIASA-IAMC-l-1-1-2_202101-210112_0.5x0.5_c20261026.nc</aircraft_co2_datafile>
+<aircraft_co2_datafile co2_cycle="1">atm/cam/ggas/emissions-cmip7_CO2_anthro_ac_ScenarioMIP_IIASA-IAMC-l-1-1-2_202101-250012_0.5x0.5_c20261211.nc</aircraft_co2_datafile>
 <aircraft_co2_meshfile co2_cycle="1">share/meshes/0.5x0.5_ESMFmesh_c20260714.nc</aircraft_co2_meshfile>
 <aircraft_co2_taxmode co2_cycle="1">extend</aircraft_co2_taxmode>
 <aircraft_co2_tintalgo co2_cycle="1">nearest</aircraft_co2_tintalgo>
 <aircraft_co2_year_align co2_cycle="1">2021</aircraft_co2_year_align>
 <aircraft_co2_year_first co2_cycle="1">2021</aircraft_co2_year_first>
-<aircraft_co2_year_last co2_cycle="1">2101</aircraft_co2_year_last>
-<co2flux_fuel_datafile co2_cycle="1">atm/cam/ggas/emissions-cmip7_CO2_anthro_surface_ScenarioMIP_IIASA-IAMC-l-1-1-1_202101-210112_0.5x0.5_c20261026.nc</co2flux_fuel_datafile>
+<aircraft_co2_year_last co2_cycle="1">2500</aircraft_co2_year_last>
+<co2flux_fuel_datafile co2_cycle="1">atm/cam/ggas/emissions-cmip7_CO2_anthro_surface_ScenarioMIP_IIASA-IAMC-l-1-1-1_202101-250012_0.5x0.5_c20261211.nc</co2flux_fuel_datafile>
 <co2flux_fuel_meshfile co2_cycle="1">share/meshes/0.5x0.5_ESMFmesh_c20260714.nc</co2flux_fuel_meshfile>
 <co2flux_fuel_taxmode co2_cycle="1">extend</co2flux_fuel_taxmode>
 <co2flux_fuel_tintalgo co2_cycle="1">nearest</co2flux_fuel_tintalgo>
 <co2flux_fuel_year_align co2_cycle="1">2021</co2flux_fuel_year_align>
 <co2flux_fuel_year_first co2_cycle="1">2021</co2flux_fuel_year_first>
-<co2flux_fuel_year_last co2_cycle="1">2101</co2flux_fuel_year_last>
+<co2flux_fuel_year_last co2_cycle="1">2500</co2flux_fuel_year_last>
 
 <!-- Nitrogen deposition -->
-<stream_ndep_data_filename>atm/ndep/cmip7/ndep_input4MIPs_surfaceFluxes_ScenarioMIP_FZJ-CMIP-nitrogen-l-1-0_gn_202101-210112_c20261026.nc</stream_ndep_data_filename>
+<stream_ndep_data_filename>atm/ndep/cmip7/ndep_input4MIPs_surfaceFluxes_ScenarioMIP_FZJ-CMIP-nitrogen-l-1-0_gn_202101-250112_c20261210.nc</stream_ndep_data_filename>
 <stream_ndep_mesh_filename>atm/ndep/cmip7/ndep_input4MIPs_surfaceFluxes_ESMFmesh_cdf5_c20251211.nc</stream_ndep_mesh_filename>
 <stream_ndep_taxmode>extend</stream_ndep_taxmode>
 <stream_ndep_varlist>drynhx:wetnhx:drynoy:wetnoy</stream_ndep_varlist>
 <stream_ndep_year_align>2021</stream_ndep_year_align>
 <stream_ndep_year_first>2021</stream_ndep_year_first>
-<stream_ndep_year_last>2101</stream_ndep_year_last>
+<stream_ndep_year_last>2501</stream_ndep_year_last>
 
 <!-- for prescribed deposition and emission fluxes -->
-<sim_year>2021-2101</sim_year>
+<sim_year>2021-2501</sim_year>
 
 </namelist_defaults>
